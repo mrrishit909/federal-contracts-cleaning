@@ -1,0 +1,10 @@
+item,rows,dollars
+transactions,124996,70282147243.39886
+modifications that take money back (negative),13389,-3555509961.1700134
+zero-dollar modifications,33235,0.0
+distinct awards,72734,
+recipients (UEI),6511,
+recipient spellings (raw name),7256,
+parent names,6190,
+parent UEIs,6270,
+parents after name normalisation,6147,

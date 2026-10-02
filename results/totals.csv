@@ -1,0 +1,5 @@
+method,dollars,times_the_correct_total
+naive: add up award value on every row,1855284817486.2725,26.4
+naive: award value once per award,339973938314.5897,4.84
+positive obligations only (ignore take-backs),73837657204.56874,1.05
+FY2025 obligations (all transactions),70282147243.39886,1.0

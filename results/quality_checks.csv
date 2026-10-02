@@ -1,0 +1,7 @@
+check_,failing_rows,passed
+one row per transaction key,0,True
+action date inside FY2025 (Oct 2024 - Sep 2025),0,True
+obligation is a number,0,True
+NAICS is IT services (5415xx),0,True
+recipient has a UEI,0,True
+recipient has a parent name,12,False
